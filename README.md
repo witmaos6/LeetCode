@@ -193,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/witmaos6/LeetCode/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/witmaos6/LeetCode/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2249-count-the-hidden-sequences](https://github.com/witmaos6/LeetCode/tree/master/2249-count-the-hidden-sequences) |
+| [2256-minimum-average-difference](https://github.com/witmaos6/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2262-solving-questions-with-brainpower](https://github.com/witmaos6/LeetCode/tree/master/2262-solving-questions-with-brainpower) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/witmaos6/LeetCode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/witmaos6/LeetCode/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
@@ -773,6 +774,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2145-grid-game](https://github.com/witmaos6/LeetCode/tree/master/2145-grid-game) |
 | [2229-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/witmaos6/LeetCode/tree/master/2229-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2249-count-the-hidden-sequences](https://github.com/witmaos6/LeetCode/tree/master/2249-count-the-hidden-sequences) |
+| [2256-minimum-average-difference](https://github.com/witmaos6/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2358-number-of-ways-to-split-array](https://github.com/witmaos6/LeetCode/tree/master/2358-number-of-ways-to-split-array) |
 | [2394-count-subarrays-with-score-less-than-k](https://github.com/witmaos6/LeetCode/tree/master/2394-count-subarrays-with-score-less-than-k) |
 | [2465-shifting-letters-ii](https://github.com/witmaos6/LeetCode/tree/master/2465-shifting-letters-ii) |
