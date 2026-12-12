@@ -7,7 +7,7 @@ public:
         for(int& Num : nums)
         {
             Num = abs(Num);
-            if(MaxP.first < Num)
+            if(MaxP.first <= Num)
             {
                 MaxP.second = MaxP.first;
                 MaxP.first = Num;
@@ -18,7 +18,6 @@ public:
             }
         }
 
-        long long Result = (long long)1e5 * MaxP.first * MaxP.second;
-        return Result;
+        return (long long)1e5 * MaxP.first * MaxP.second;
     }
 };
