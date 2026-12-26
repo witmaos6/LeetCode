@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs)
     {
-        unordered_map<int, bool> Table;
+        map<int, bool> Table;
         for(int& Bulb : bulbs)
         {
             if(Table.count(Bulb))
@@ -22,7 +22,7 @@ public:
             if(Switch)
                 Result.push_back(Bulb);
         }
-        ranges::sort(Result);
+        
         return Result;
     }
 };
