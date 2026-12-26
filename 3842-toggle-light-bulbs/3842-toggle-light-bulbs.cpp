@@ -2,25 +2,17 @@ class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs)
     {
-        map<int, bool> Table;
+        vector<bool> Table(101);
         for(int& Bulb : bulbs)
         {
-            if(Table.count(Bulb))
-            {
-                Table[Bulb] = !Table[Bulb];
-            }
-            else
-            {
-                Table[Bulb] = true;
-            }
+            Table[Bulb] = !Table[Bulb];
         }
 
         vector<int> Result;
-        Result.reserve(Table.size());
-        for(auto&[Bulb, Switch] : Table)
+        for(int i = 1; i < 101; i++)
         {
-            if(Switch)
-                Result.push_back(Bulb);
+            if(Table[i])
+                Result.push_back(i);
         }
         
         return Result;
