@@ -3,36 +3,20 @@ public:
     string kthDistinct(vector<string>& arr, int k)
     {
         const int NotDistinct = -1;
-        const int N = static_cast<int>(arr.size());
         unordered_map<string, int> Table;
         
-        for(int i = 0; i < N; i++)
+        for(const string& Str : arr)
         {
-            if(Table.find(arr[i]) != Table.end())
-            {
-                Table[arr[i]] = NotDistinct;
-            }
-            else
-            {
-                Table[arr[i]] = i;
-            }
+            Table[Str]++;
         }
-        
-        vector<int> ResultIndex;
-        for(auto&[Str, Index] : Table)
+
+        for(const string& Str : arr)
         {
-            if(Index != NotDistinct)
+            if(Table[Str] == 1 && --k == 0)
             {
-                ResultIndex.push_back(Index);
+                return Str;
             }
         }
-        
-        sort(ResultIndex.begin(), ResultIndex.end());
-        
-        if(k > ResultIndex.size())
-        {
-            return "";
-        }
-        return arr[ResultIndex[k - 1]];
+        return "";
     }
 };
